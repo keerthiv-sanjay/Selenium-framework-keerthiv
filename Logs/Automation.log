@@ -1,0 +1,894 @@
+2026-07-14 22:37:13,217 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-14 22:37:13,258 INFO  BaseTest - Browser = chrome
+2026-07-14 22:37:24,063 INFO  BaseTest - URL Recieved
+2026-07-14 22:37:24,063 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-14 22:37:28,350 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (0180b7fb33b4bba8ec6947ac59d168e0)
+2026-07-14 22:37:28,472 INFO  BaseTest - Closing Browser
+2026-07-14 22:37:28,739 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-15 22:18:49,058 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-15 22:18:49,217 INFO  BaseTest - Browser = chrome
+2026-07-15 22:19:07,029 INFO  BaseTest - URL Recieved
+2026-07-15 22:19:07,065 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-15 22:19:07,278 INFO  HomePageTest - Widgets
+2026-07-15 22:19:07,871 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (49883d456e9f43bf1b94009f02bb11df)
+2026-07-15 22:19:08,080 INFO  BaseTest - Closing Browser
+2026-07-15 22:19:08,678 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-15 22:25:10,651 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-15 22:25:10,756 INFO  BaseTest - Browser = chrome
+2026-07-15 22:25:20,565 INFO  BaseTest - URL Recieved
+2026-07-15 22:25:20,595 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-15 22:25:20,772 INFO  HomePageTest - Widgets
+2026-07-15 22:25:20,869 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (f683ee262c9b518fd501318dc136bfdc)
+2026-07-15 22:25:21,235 INFO  BaseTest - Closing Browser
+2026-07-15 22:25:22,058 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-15 22:26:02,757 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-15 22:26:02,867 INFO  BaseTest - Browser = chrome
+2026-07-15 22:26:11,392 INFO  BaseTest - URL Recieved
+2026-07-15 22:26:11,424 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-15 22:26:11,633 INFO  HomePageTest - Widgets
+2026-07-15 22:26:11,734 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (9492972354174220864444d5e66f056b)
+2026-07-15 22:26:12,204 INFO  BaseTest - Closing Browser
+2026-07-15 22:26:12,950 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-15 22:27:21,364 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-15 22:27:23,026 INFO  TestListener - FAILED : TitleValidation
+2026-07-15 22:27:23,038 INFO  BaseTest - Browser = chrome
+2026-07-15 22:27:29,280 INFO  BaseTest - Browser = chrome
+2026-07-15 22:27:37,836 INFO  BaseTest - URL Recieved
+2026-07-15 22:27:37,870 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-15 22:27:38,278 INFO  HomePageTest - Widgets
+2026-07-15 22:27:38,529 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (fd3c2c7c5a8909d08330a09349cfdd8a)
+2026-07-15 22:27:38,865 INFO  BaseTest - Closing Browser
+2026-07-15 22:28:34,039 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-15 22:28:35,467 INFO  TestListener - FAILED : TitleValidation
+2026-07-15 22:28:35,479 INFO  BaseTest - Browser = chrome
+2026-07-19 17:27:30,390 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:27:32,638 ERROR TestListener - FAILED : TitleValidation
+2026-07-19 17:32:30,165 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:32:31,351 ERROR TestListener - FAILED : TitleValidation
+2026-07-19 17:35:37,489 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:35:38,602 ERROR TestListener - FAILED : TitleValidation
+2026-07-19 17:37:03,405 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:37:04,527 ERROR TestListener - FAILED : TitleValidation
+2026-07-19 17:40:24,038 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:40:25,278 ERROR TestListener - FAILED : TitleValidation
+2026-07-19 17:42:16,927 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-19 17:42:18,207 INFO  DriverFactory - Browser = chrome
+2026-07-19 17:42:32,142 INFO  BaseTest - URL Recieved
+2026-07-19 17:42:32,167 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-19 17:42:35,023 INFO  HomePageTest - demosite
+2026-07-19 17:42:35,032 INFO  HomePageTest - the title isdemosite
+2026-07-19 17:42:35,040 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (c1d00284f66955e1022110724cbbfb2d)
+2026-07-19 17:42:35,376 INFO  BaseTest - Closing Browser
+2026-07-19 17:42:35,923 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 21:49:43,000 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 21:49:44,401 INFO  DriverFactory - Browser = chrome
+2026-07-21 21:49:57,075 INFO  BaseTest - URL Recieved
+2026-07-21 21:49:57,101 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 21:49:59,637 INFO  HomePageTest - demosite
+2026-07-21 21:49:59,641 INFO  HomePageTest - the title isdemosite
+2026-07-21 21:49:59,659 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (415f6628aeac5fe7e83845ac2921492f)
+2026-07-21 21:50:00,001 INFO  BaseTest - Closing Browser
+2026-07-21 21:50:00,572 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:07:41,304 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:07:42,614 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:07:51,297 INFO  BaseTest - URL Recieved
+2026-07-21 22:07:51,325 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:07:53,525 INFO  HomePageTest - demosite
+2026-07-21 22:07:53,532 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:07:53,547 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (1b700dfc8f315da9d7c0ee81f01e07d3)
+2026-07-21 22:07:53,859 INFO  BaseTest - Closing Browser
+2026-07-21 22:07:54,331 ERROR TestListener - FAILED : ElementsSectionBoxValidation
+2026-07-21 22:07:54,344 ERROR TestListener - FAILED : FormsSectionBoxValidation
+2026-07-21 22:07:54,353 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:08:55,354 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:08:56,707 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:09:04,705 INFO  BaseTest - URL Recieved
+2026-07-21 22:09:04,728 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:09:07,737 INFO  HomePageTest - demosite
+2026-07-21 22:09:07,744 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:09:07,754 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (946890da63a51bed129259b6b02b17b3)
+2026-07-21 22:09:08,131 INFO  BaseTest - Closing Browser
+2026-07-21 22:09:08,762 ERROR TestListener - FAILED : ElementsSectionBoxValidation
+2026-07-21 22:09:08,785 ERROR TestListener - FAILED : FormsSectionBoxValidation
+2026-07-21 22:09:08,799 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:11:49,258 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:11:50,524 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:11:57,944 INFO  BaseTest - URL Recieved
+2026-07-21 22:11:57,976 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:12:00,145 INFO  HomePageTest - demosite
+2026-07-21 22:12:00,155 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:12:00,164 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (0ed5efbe7dad70aa547471ce03615f32)
+2026-07-21 22:12:00,438 INFO  BaseTest - Closing Browser
+2026-07-21 22:12:00,947 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:12:06,972 INFO  BaseTest - URL Recieved
+2026-07-21 22:12:06,977 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:12:07,077 INFO  HomePageTest - Elements
+2026-07-21 22:12:07,077 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (ead985e74fb13201aa49bd06708e456d)
+2026-07-21 22:12:07,459 INFO  BaseTest - Closing Browser
+2026-07-21 22:12:07,907 ERROR TestListener - FAILED : FormsSectionBoxValidation
+2026-07-21 22:12:07,921 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:18:54,728 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:18:55,803 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:19:04,055 INFO  BaseTest - URL Recieved
+2026-07-21 22:19:04,088 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:19:05,863 INFO  HomePageTest - demosite
+2026-07-21 22:19:05,874 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:19:05,879 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (a5124c495072b3c738049ca983c6b6c3)
+2026-07-21 22:19:06,146 INFO  BaseTest - Closing Browser
+2026-07-21 22:19:06,662 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:19:14,073 INFO  BaseTest - URL Recieved
+2026-07-21 22:19:14,077 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:19:14,178 INFO  HomePageTest - Elements
+2026-07-21 22:19:14,180 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (f475c47050d4bc5cc593477521cb1290)
+2026-07-21 22:19:14,593 INFO  BaseTest - Closing Browser
+2026-07-21 22:19:15,111 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:19:21,672 INFO  BaseTest - URL Recieved
+2026-07-21 22:19:21,677 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:19:21,776 INFO  HomePageTest - Elements
+2026-07-21 22:19:21,790 INFO  BaseTest - =======================================
+2026-07-21 22:19:21,790 INFO  BaseTest - Retry Attempt : 1
+2026-07-21 22:19:21,806 INFO  BaseTest - Test Name     : FormsSectionBoxValidation
+2026-07-21 22:19:21,806 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Forms] but found [Elements]
+2026-07-21 22:19:21,806 INFO  BaseTest - =======================================
+2026-07-21 22:19:21,806 WARN  TestListener - FAILED : FormsSectionBoxValidation
+2026-07-21 22:19:21,817 INFO  BaseTest - Closing Browser
+2026-07-21 22:19:22,179 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:19:28,821 INFO  BaseTest - URL Recieved
+2026-07-21 22:19:28,821 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:19:28,915 INFO  HomePageTest - Elements
+2026-07-21 22:19:28,915 ERROR TestListener - FAILED : FormsSectionBoxValidation
+2026-07-21 22:19:29,329 INFO  BaseTest - Closing Browser
+2026-07-21 22:19:29,803 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:20:20,890 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:20:22,318 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:20:29,533 INFO  BaseTest - URL Recieved
+2026-07-21 22:20:29,554 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:20:29,731 INFO  HomePageTest - Elements
+2026-07-21 22:20:29,748 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (8243942d1211451318643702fce3de5a)
+2026-07-21 22:20:30,119 INFO  BaseTest - Closing Browser
+2026-07-21 22:20:30,577 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:20:35,713 INFO  BaseTest - URL Recieved
+2026-07-21 22:20:35,718 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:20:35,811 INFO  HomePageTest - Forms
+2026-07-21 22:20:35,826 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (dc977840ff539c97101c1821954472bc)
+2026-07-21 22:20:36,354 INFO  BaseTest - Closing Browser
+2026-07-21 22:20:36,799 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:24:39,201 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:24:40,293 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:24:47,229 INFO  BaseTest - URL Recieved
+2026-07-21 22:24:47,255 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:24:49,396 INFO  HomePageTest - demosite
+2026-07-21 22:24:49,403 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:24:49,412 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (ffa97e959e136ff629ba930b8be595f7)
+2026-07-21 22:24:49,687 INFO  BaseTest - Closing Browser
+2026-07-21 22:24:50,200 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:24:56,298 INFO  BaseTest - URL Recieved
+2026-07-21 22:24:56,303 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:24:56,394 INFO  HomePageTest - Elements
+2026-07-21 22:24:56,397 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (0d05648237b3bc3b9e3c67e8a396c973)
+2026-07-21 22:24:56,825 INFO  BaseTest - Closing Browser
+2026-07-21 22:24:57,288 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:25:04,025 INFO  BaseTest - URL Recieved
+2026-07-21 22:25:04,032 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:25:04,128 INFO  HomePageTest - Forms
+2026-07-21 22:25:04,141 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (d8eed022eab8a2fc323fcbda7245c3df)
+2026-07-21 22:25:04,533 INFO  BaseTest - Closing Browser
+2026-07-21 22:25:04,897 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:25:31,132 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:25:32,270 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:25:39,616 INFO  BaseTest - URL Recieved
+2026-07-21 22:25:39,636 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:25:42,316 INFO  HomePageTest - demosite
+2026-07-21 22:25:42,324 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:25:42,335 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (38e69d6e03fbee56ecf3cc175bc286d0)
+2026-07-21 22:25:42,583 INFO  BaseTest - Closing Browser
+2026-07-21 22:25:43,048 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:25:49,673 INFO  BaseTest - URL Recieved
+2026-07-21 22:25:49,678 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:25:49,772 INFO  HomePageTest - Elements
+2026-07-21 22:25:49,774 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (f381092b65a10ae636784c171cb8548f)
+2026-07-21 22:25:50,163 INFO  BaseTest - Closing Browser
+2026-07-21 22:25:50,570 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:25:56,374 INFO  BaseTest - URL Recieved
+2026-07-21 22:25:56,380 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:25:56,468 INFO  HomePageTest - Forms
+2026-07-21 22:25:56,478 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (00b0534b8bcc6b9d62f726cc478b35ef)
+2026-07-21 22:25:56,909 INFO  BaseTest - Closing Browser
+2026-07-21 22:25:57,334 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:01,154 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:01,168 INFO  TestListener -  Testing STARTED : AlertFrameSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:26:04,112 INFO  HomePageTest - Elements
+2026-07-21 22:26:04,124 INFO  BaseTest - =======================================
+2026-07-21 22:26:04,127 INFO  BaseTest - Retry Attempt : 1
+2026-07-21 22:26:04,127 INFO  BaseTest - Test Name     : AlertFrameSectionBoxValidation
+2026-07-21 22:26:04,127 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Alerts, Frame & Windows] but found [Elements]
+2026-07-21 22:26:04,129 INFO  BaseTest - =======================================
+2026-07-21 22:26:04,129 WARN  TestListener - FAILED : AlertFrameSectionBoxValidation
+2026-07-21 22:26:04,139 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:04,524 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:11,147 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:11,151 INFO  TestListener -  Testing STARTED : AlertFrameSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:26:11,245 INFO  HomePageTest - Elements
+2026-07-21 22:26:11,247 ERROR TestListener - FAILED : AlertFrameSectionBoxValidation
+2026-07-21 22:26:11,677 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:12,025 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:19,420 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:19,424 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:26:19,509 INFO  HomePageTest - Elements
+2026-07-21 22:26:19,512 INFO  BaseTest - =======================================
+2026-07-21 22:26:19,512 INFO  BaseTest - Retry Attempt : 1
+2026-07-21 22:26:19,512 INFO  BaseTest - Test Name     : WidgetsSectionBoxValidation
+2026-07-21 22:26:19,514 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Widgets] but found [Elements]
+2026-07-21 22:26:19,514 INFO  BaseTest - =======================================
+2026-07-21 22:26:19,516 WARN  TestListener - FAILED : WidgetsSectionBoxValidation
+2026-07-21 22:26:19,524 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:19,888 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:26,303 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:26,306 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:26:26,400 INFO  HomePageTest - Elements
+2026-07-21 22:26:26,400 ERROR TestListener - FAILED : WidgetsSectionBoxValidation
+2026-07-21 22:26:26,812 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:27,213 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:34,140 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:34,144 INFO  TestListener -  Testing STARTED : InteractionsSectionBoxValidation : InteractionsSectionBox Validation
+2026-07-21 22:26:34,244 INFO  HomePageTest - Elements
+2026-07-21 22:26:34,246 INFO  BaseTest - =======================================
+2026-07-21 22:26:34,248 INFO  BaseTest - Retry Attempt : 1
+2026-07-21 22:26:34,250 INFO  BaseTest - Test Name     : InteractionsSectionBoxValidation
+2026-07-21 22:26:34,250 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Interactions] but found [Elements]
+2026-07-21 22:26:34,250 INFO  BaseTest - =======================================
+2026-07-21 22:26:34,250 WARN  TestListener - FAILED : InteractionsSectionBoxValidation
+2026-07-21 22:26:34,255 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:34,732 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:42,024 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:42,028 INFO  TestListener -  Testing STARTED : InteractionsSectionBoxValidation : InteractionsSectionBox Validation
+2026-07-21 22:26:42,135 INFO  HomePageTest - Elements
+2026-07-21 22:26:42,135 ERROR TestListener - FAILED : InteractionsSectionBoxValidation
+2026-07-21 22:26:42,528 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:42,867 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:49,655 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:49,658 INFO  TestListener -  Testing STARTED : BookStoreSectionBoxValidation : BookStoreSectionBox Validation
+2026-07-21 22:26:49,761 INFO  HomePageTest - Elements
+2026-07-21 22:26:49,762 INFO  BaseTest - =======================================
+2026-07-21 22:26:49,762 INFO  BaseTest - Retry Attempt : 1
+2026-07-21 22:26:49,762 INFO  BaseTest - Test Name     : BookStoreSectionBoxValidation
+2026-07-21 22:26:49,762 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Book Store Application] but found [Elements]
+2026-07-21 22:26:49,762 INFO  BaseTest - =======================================
+2026-07-21 22:26:49,763 WARN  TestListener - FAILED : BookStoreSectionBoxValidation
+2026-07-21 22:26:49,766 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:50,108 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:26:56,109 INFO  BaseTest - URL Recieved
+2026-07-21 22:26:56,112 INFO  TestListener -  Testing STARTED : BookStoreSectionBoxValidation : BookStoreSectionBox Validation
+2026-07-21 22:26:56,205 INFO  HomePageTest - Elements
+2026-07-21 22:26:56,206 ERROR TestListener - FAILED : BookStoreSectionBoxValidation
+2026-07-21 22:26:56,786 INFO  BaseTest - Closing Browser
+2026-07-21 22:26:57,162 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-21 22:28:05,568 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-21 22:28:06,673 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:15,508 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:15,538 INFO  TestListener -  Testing STARTED : TitleValidation : Title Validation
+2026-07-21 22:28:17,699 INFO  HomePageTest - demosite
+2026-07-21 22:28:17,709 INFO  HomePageTest - the title isdemosite
+2026-07-21 22:28:17,720 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (04ccf5737923e21e710d465ededeff70)
+2026-07-21 22:28:18,014 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:18,500 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:25,517 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:25,522 INFO  TestListener -  Testing STARTED : ElementsSectionBoxValidation : ElementsSectionBox Validation
+2026-07-21 22:28:25,606 INFO  HomePageTest - Elements
+2026-07-21 22:28:25,611 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (afed0fdcd1005068c9a6809ab6feac01)
+2026-07-21 22:28:26,046 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:26,435 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:33,201 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:33,204 INFO  TestListener -  Testing STARTED : FormsSectionBoxValidation : FormsSectionBox Validation
+2026-07-21 22:28:33,304 INFO  HomePageTest - Forms
+2026-07-21 22:28:33,311 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (7e3c79859b7caf4362a2b4698b6556b2)
+2026-07-21 22:28:33,923 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:34,300 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:43,845 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:43,851 INFO  TestListener -  Testing STARTED : AlertFrameSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:28:43,977 INFO  HomePageTest - Alerts, Frame & Windows
+2026-07-21 22:28:43,977 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (cbeb60ca4cc1b4545d340eb45773de47)
+2026-07-21 22:28:44,541 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:44,932 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:51,497 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:51,504 INFO  TestListener -  Testing STARTED : WidgetsSectionBoxValidation : AlertFrameSectionBox Validation
+2026-07-21 22:28:51,587 INFO  HomePageTest - Widgets
+2026-07-21 22:28:51,587 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (a60c3fff1cd1304a51a5a2f558b221b9)
+2026-07-21 22:28:52,014 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:52,402 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:28:58,442 INFO  BaseTest - URL Recieved
+2026-07-21 22:28:58,450 INFO  TestListener -  Testing STARTED : InteractionsSectionBoxValidation : InteractionsSectionBox Validation
+2026-07-21 22:28:58,551 INFO  HomePageTest - Interactions
+2026-07-21 22:28:58,551 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (e0d89f9216b00cf31ca0d56a0c3c1375)
+2026-07-21 22:28:58,982 INFO  BaseTest - Closing Browser
+2026-07-21 22:28:59,359 INFO  DriverFactory - Browser = chrome
+2026-07-21 22:29:05,167 INFO  BaseTest - URL Recieved
+2026-07-21 22:29:05,178 INFO  TestListener -  Testing STARTED : BookStoreSectionBoxValidation : BookStoreSectionBox Validation
+2026-07-21 22:29:05,276 INFO  HomePageTest - Book Store Application
+2026-07-21 22:29:05,276 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (067042bdbcc7d3deaab77a7ee6447dd7)
+2026-07-21 22:29:05,670 INFO  BaseTest - Closing Browser
+2026-07-21 22:29:06,064 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-22 22:14:16,134 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:14:16,213 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:14:16,246 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-22 22:22:01,385 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:22:03,015 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:22:15,142 INFO  BaseTest - URL Recieved
+2026-07-22 22:22:15,174 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:22:22,980 INFO  BaseTest - =======================================
+2026-07-22 22:22:22,982 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:22:22,982 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:22:22,982 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:22:22,982 INFO  BaseTest - =======================================
+2026-07-22 22:22:22,991 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:22:23,002 INFO  BaseTest - Closing Browser
+2026-07-22 22:22:23,534 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:22:32,081 INFO  BaseTest - URL Recieved
+2026-07-22 22:22:32,085 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:22:39,172 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:22:39,428 INFO  BaseTest - Closing Browser
+2026-07-22 22:22:39,905 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:22:46,883 INFO  BaseTest - URL Recieved
+2026-07-22 22:22:46,889 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:22:54,377 INFO  BaseTest - =======================================
+2026-07-22 22:22:54,377 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:22:54,377 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:22:54,377 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:22:54,377 INFO  BaseTest - =======================================
+2026-07-22 22:22:54,377 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:22:54,382 INFO  BaseTest - Closing Browser
+2026-07-22 22:22:54,871 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:23:04,194 INFO  BaseTest - URL Recieved
+2026-07-22 22:23:04,201 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:23:11,798 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:23:12,081 INFO  BaseTest - Closing Browser
+2026-07-22 22:23:12,560 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-22 22:27:25,234 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:27:26,652 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:27:26,665 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-22 22:29:11,254 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:29:12,729 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:29:21,701 INFO  BaseTest - URL Recieved
+2026-07-22 22:29:21,725 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:29:29,499 INFO  BaseTest - =======================================
+2026-07-22 22:29:29,500 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:29:29,500 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:29:29,500 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:29:29,500 INFO  BaseTest - =======================================
+2026-07-22 22:29:29,510 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:29:29,516 INFO  BaseTest - Closing Browser
+2026-07-22 22:29:30,007 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:29:37,159 INFO  BaseTest - URL Recieved
+2026-07-22 22:29:37,162 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:29:37,221 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:29:37,305 INFO  BaseTest - Closing Browser
+2026-07-22 22:29:37,689 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:29:41,737 INFO  BaseTest - URL Recieved
+2026-07-22 22:29:41,743 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:29:41,813 INFO  BaseTest - =======================================
+2026-07-22 22:29:41,814 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:29:41,815 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:29:41,819 INFO  BaseTest - Reason        : org.openqa.selenium.NoSuchElementException: Unable to find element with locator By.xpath: //h5[text()='Elements']
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: driver.version: RemoteWebDriver
+2026-07-22 22:29:41,819 INFO  BaseTest - =======================================
+2026-07-22 22:29:41,820 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:29:41,844 INFO  BaseTest - Closing Browser
+2026-07-22 22:29:42,247 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:29:46,603 INFO  BaseTest - URL Recieved
+2026-07-22 22:29:46,613 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:29:46,641 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:29:46,746 INFO  BaseTest - Closing Browser
+2026-07-22 22:29:47,169 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-22 22:32:55,816 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:32:57,087 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:33:05,354 INFO  BaseTest - URL Recieved
+2026-07-22 22:33:05,383 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:33:13,988 INFO  BaseTest - =======================================
+2026-07-22 22:33:13,988 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:33:13,992 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:33:13,992 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:33:13,992 INFO  BaseTest - =======================================
+2026-07-22 22:33:14,009 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:33:14,019 INFO  BaseTest - Closing Browser
+2026-07-22 22:33:14,592 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:33:18,726 INFO  BaseTest - URL Recieved
+2026-07-22 22:33:18,733 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:33:18,792 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:33:18,972 INFO  BaseTest - Closing Browser
+2026-07-22 22:33:19,281 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:34:20,110 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:34:21,473 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:34:31,446 INFO  BaseTest - URL Recieved
+2026-07-22 22:34:31,469 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:34:39,184 INFO  BaseTest - =======================================
+2026-07-22 22:34:39,184 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:34:39,184 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:34:39,184 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:34:39,184 INFO  BaseTest - =======================================
+2026-07-22 22:34:39,200 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:34:39,200 INFO  BaseTest - Closing Browser
+2026-07-22 22:34:39,756 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:34:43,857 INFO  BaseTest - URL Recieved
+2026-07-22 22:34:43,865 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:34:43,908 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:34:44,017 INFO  BaseTest - Closing Browser
+2026-07-22 22:34:44,461 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:36:17,472 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:36:18,847 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:36:25,947 INFO  BaseTest - URL Recieved
+2026-07-22 22:36:25,971 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:36:33,869 INFO  BaseTest - =======================================
+2026-07-22 22:36:33,869 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:36:33,869 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:36:33,869 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [Sanjay@gmail.com] but found [45]
+2026-07-22 22:36:33,869 INFO  BaseTest - =======================================
+2026-07-22 22:36:33,894 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:36:33,902 INFO  BaseTest - Closing Browser
+2026-07-22 22:36:34,419 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:36:38,507 INFO  BaseTest - URL Recieved
+2026-07-22 22:36:38,520 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:36:38,580 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:36:38,693 INFO  BaseTest - Closing Browser
+2026-07-22 22:36:39,089 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:37:53,725 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-22 22:37:55,408 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:38:05,051 INFO  BaseTest - URL Recieved
+2026-07-22 22:38:05,090 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:38:20,850 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (7d9de99563bd60f8ace09baa658664dc)
+2026-07-22 22:38:21,366 INFO  BaseTest - Closing Browser
+2026-07-22 22:38:22,474 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:38:29,898 INFO  BaseTest - URL Recieved
+2026-07-22 22:38:29,901 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:38:32,496 INFO  BaseTest - =======================================
+2026-07-22 22:38:32,497 INFO  BaseTest - Retry Attempt : 1
+2026-07-22 22:38:32,497 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-22 22:38:32,500 INFO  BaseTest - Reason        : org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='text' and text()='Web Tables']"}
+  (Session info: chrome=150.0.7871.129)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [786255f5cebf6702c86bfa934e38c815, findElement {using=xpath, value=//span[@class='text' and text()='Web Tables']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.129, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\KEERTH~1.UG\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56895}, goog:processID: 14708, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56895/devtoo..., se:cdpVersion: 150.0.7871.129, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 786255f5cebf6702c86bfa934e38c815
+2026-07-22 22:38:32,501 INFO  BaseTest - =======================================
+2026-07-22 22:38:32,503 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-22 22:38:32,515 INFO  BaseTest - Closing Browser
+2026-07-22 22:38:32,961 INFO  DriverFactory - Browser = chrome
+2026-07-22 22:38:37,899 INFO  BaseTest - URL Recieved
+2026-07-22 22:38:37,905 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-22 22:38:37,949 ERROR TestListener - FAILED : WebtablesValidation
+2026-07-22 22:38:38,003 INFO  BaseTest - Closing Browser
+2026-07-22 22:38:38,425 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 15:51:05,401 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 15:51:06,014 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:51:12,906 INFO  BaseTest - URL Recieved
+2026-07-25 15:51:12,912 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 15:51:14,782 INFO  BaseTest - =======================================
+2026-07-25 15:51:14,782 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 15:51:14,782 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-25 15:51:14,783 INFO  BaseTest - Reason        : org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//h1[text()='Web Tables']"}
+  (Session info: chrome=150.0.7871.182)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d4b7714c2e1a55e677193f60ed2c8e88, findElement {value=//h1[text()='Web Tables'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.182, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\KEERTH~1.UG\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57083}, goog:processID: 15564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57083/devtoo..., se:cdpVersion: 150.0.7871.182, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d4b7714c2e1a55e677193f60ed2c8e88
+2026-07-25 15:51:14,783 INFO  BaseTest - =======================================
+2026-07-25 15:51:14,785 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-25 15:51:14,789 INFO  BaseTest - Closing Browser
+2026-07-25 15:51:14,964 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:51:19,188 INFO  BaseTest - URL Recieved
+2026-07-25 15:51:19,189 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 15:56:11,827 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 15:56:12,322 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:56:16,813 INFO  BaseTest - URL Recieved
+2026-07-25 15:56:16,822 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 15:56:17,238 INFO  BaseTest - =======================================
+2026-07-25 15:56:17,239 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 15:56:17,239 INFO  BaseTest - Test Name     : WebtablesValidation
+2026-07-25 15:56:17,241 INFO  BaseTest - Reason        : org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@class='text' and text()='Web Tables']"}
+  (Session info: chrome=150.0.7871.182)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4553fe0cf49e55f70e5b7a4142c5201d, findElement {value=//span[@class='text' and text()='Web Tables'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.182, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\KEERTH~1.UG\AppDat...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63840}, goog:processID: 19028, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63840/devtoo..., se:cdpVersion: 150.0.7871.182, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4553fe0cf49e55f70e5b7a4142c5201d
+2026-07-25 15:56:17,242 INFO  BaseTest - =======================================
+2026-07-25 15:56:17,250 WARN  TestListener - FAILED : WebtablesValidation
+2026-07-25 15:56:17,255 INFO  BaseTest - Closing Browser
+2026-07-25 15:56:17,470 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:56:21,707 INFO  BaseTest - URL Recieved
+2026-07-25 15:56:21,711 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 15:56:25,948 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (3e6a917add55766519856843099ecdea)
+2026-07-25 15:56:26,099 INFO  BaseTest - Closing Browser
+2026-07-25 15:56:26,299 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 15:57:51,850 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 15:57:52,353 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:57:57,949 INFO  BaseTest - URL Recieved
+2026-07-25 15:57:57,960 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 15:58:02,072 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (ef5130aea9903f96f0987d4bd88e1f89)
+2026-07-25 15:58:02,233 INFO  BaseTest - Closing Browser
+2026-07-25 15:58:02,503 INFO  DriverFactory - Browser = chrome
+2026-07-25 15:58:06,545 INFO  BaseTest - URL Recieved
+2026-07-25 15:58:06,545 INFO  TestListener -  Testing STARTED : LinksValidation : Web Tables Page Validation
+2026-07-25 15:58:07,779 INFO  ElementsPageTest - B7E44820B853F427EAC60DF0A54D81C1
+2026-07-25 15:58:08,204 INFO  ElementsPageTest - B7E44820B853F427EAC60DF0A54D81C1
+2026-07-25 15:58:08,264 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (5b2830075aee8864588b69984f6a90bd)
+2026-07-25 15:58:08,411 INFO  BaseTest - Closing Browser
+2026-07-25 15:58:08,616 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 16:01:31,989 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 16:01:32,017 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:01:36,605 INFO  BaseTest - URL Recieved
+2026-07-25 16:01:36,615 INFO  TestListener -  Testing STARTED : ElementsPageNavigation : Elements Page Navigation
+2026-07-25 16:01:41,566 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (b047abb753de497b2d68e0a42815467e)
+2026-07-25 16:01:41,687 INFO  BaseTest - Closing Browser
+2026-07-25 16:01:41,947 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:01:45,884 INFO  BaseTest - URL Recieved
+2026-07-25 16:01:45,887 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:01:49,218 INFO  ElementsPageTest - notes
+2026-07-25 16:01:49,226 INFO  ElementsPageTest - react
+2026-07-25 16:01:49,232 INFO  ElementsPageTest - angular
+2026-07-25 16:01:49,232 INFO  ElementsPageTest - office
+2026-07-25 16:01:49,248 INFO  ElementsPageTest - public
+2026-07-25 16:01:49,248 INFO  ElementsPageTest - private
+2026-07-25 16:01:49,264 INFO  ElementsPageTest - classified
+2026-07-25 16:01:49,270 INFO  ElementsPageTest - general
+2026-07-25 16:01:49,280 INFO  ElementsPageTest - wordFile
+2026-07-25 16:01:49,298 INFO  BaseTest - =======================================
+2026-07-25 16:01:49,298 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 16:01:49,298 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-25 16:01:49,298 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [true] but found [false]
+2026-07-25 16:01:49,298 INFO  BaseTest - =======================================
+2026-07-25 16:01:49,298 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:01:49,298 INFO  BaseTest - Closing Browser
+2026-07-25 16:01:49,501 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:01:54,896 INFO  BaseTest - URL Recieved
+2026-07-25 16:01:54,898 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:01:58,175 INFO  ElementsPageTest - notes
+2026-07-25 16:01:58,184 INFO  ElementsPageTest - react
+2026-07-25 16:01:58,191 INFO  ElementsPageTest - angular
+2026-07-25 16:01:58,202 INFO  ElementsPageTest - office
+2026-07-25 16:01:58,209 INFO  ElementsPageTest - public
+2026-07-25 16:01:58,216 INFO  ElementsPageTest - private
+2026-07-25 16:01:58,224 INFO  ElementsPageTest - classified
+2026-07-25 16:01:58,224 INFO  ElementsPageTest - general
+2026-07-25 16:01:58,240 INFO  ElementsPageTest - wordFile
+2026-07-25 16:01:58,240 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:01:58,358 INFO  BaseTest - Closing Browser
+2026-07-25 16:01:58,562 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:02:02,412 INFO  BaseTest - URL Recieved
+2026-07-25 16:02:02,414 INFO  TestListener -  Testing STARTED : RadioButtonValidation : Radio Button Page Validation
+2026-07-25 16:02:03,816 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (293ae31d87827ae24c15104397e4d302)
+2026-07-25 16:02:03,953 INFO  BaseTest - Closing Browser
+2026-07-25 16:02:04,188 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:02:08,223 INFO  BaseTest - URL Recieved
+2026-07-25 16:02:08,223 INFO  TestListener -  Testing STARTED : ButtonsValidation : Buttons Page Validation
+2026-07-25 16:02:09,866 INFO  ElementsPageTest - You have done a double click
+2026-07-25 16:02:09,866 INFO  ElementsPageTest - You have done a right click
+2026-07-25 16:02:09,866 INFO  ElementsPageTest - You have done a dynamic click
+2026-07-25 16:02:09,866 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (462a14b362d43aaf8aa4d6a9283a8ed3)
+2026-07-25 16:02:10,011 INFO  BaseTest - Closing Browser
+2026-07-25 16:02:10,575 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:02:14,465 INFO  BaseTest - URL Recieved
+2026-07-25 16:02:14,465 INFO  TestListener -  Testing STARTED : WebtablesValidation : Web Tables Page Validation
+2026-07-25 16:02:18,143 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (c6086cb421c0b72a992f848555a77c88)
+2026-07-25 16:02:18,288 INFO  BaseTest - Closing Browser
+2026-07-25 16:02:18,487 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:02:22,383 INFO  BaseTest - URL Recieved
+2026-07-25 16:02:22,385 INFO  TestListener -  Testing STARTED : LinksValidation : Web Tables Page Validation
+2026-07-25 16:02:23,442 INFO  ElementsPageTest - EDCB792988B8BCA92DDB70D068B580EF
+2026-07-25 16:02:23,856 INFO  ElementsPageTest - EDCB792988B8BCA92DDB70D068B580EF
+2026-07-25 16:02:23,935 INFO  TestListener - Listener Driver : ChromeDriver: chrome on windows (52c9f91d0377544aa8b48193eb81309a)
+2026-07-25 16:02:24,075 INFO  BaseTest - Closing Browser
+2026-07-25 16:02:24,282 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 16:04:10,881 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 16:04:10,910 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:04:15,223 INFO  BaseTest - URL Recieved
+2026-07-25 16:04:15,232 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:04:18,768 INFO  ElementsPageTest - notes
+2026-07-25 16:04:18,779 INFO  ElementsPageTest - react
+2026-07-25 16:04:18,789 INFO  ElementsPageTest - angular
+2026-07-25 16:04:18,798 INFO  ElementsPageTest - office
+2026-07-25 16:04:18,807 INFO  ElementsPageTest - public
+2026-07-25 16:04:18,816 INFO  ElementsPageTest - private
+2026-07-25 16:04:18,825 INFO  ElementsPageTest - classified
+2026-07-25 16:04:18,828 INFO  ElementsPageTest - general
+2026-07-25 16:04:18,828 INFO  ElementsPageTest - wordFile
+2026-07-25 16:04:18,859 INFO  BaseTest - =======================================
+2026-07-25 16:04:18,859 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 16:04:18,859 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-25 16:04:18,859 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [true] but found [false]
+2026-07-25 16:04:18,859 INFO  BaseTest - =======================================
+2026-07-25 16:04:18,867 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:04:18,867 INFO  BaseTest - Closing Browser
+2026-07-25 16:04:19,081 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:04:23,012 INFO  BaseTest - URL Recieved
+2026-07-25 16:04:23,012 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:04:24,464 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:04:24,658 INFO  BaseTest - Closing Browser
+2026-07-25 16:04:24,834 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 16:07:11,512 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 16:07:11,541 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:07:17,611 INFO  BaseTest - URL Recieved
+2026-07-25 16:07:17,619 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:07:21,686 INFO  ElementsPageTest - notes
+2026-07-25 16:07:21,699 INFO  ElementsPageTest - react
+2026-07-25 16:07:21,715 INFO  ElementsPageTest - angular
+2026-07-25 16:07:21,731 INFO  ElementsPageTest - office
+2026-07-25 16:07:21,762 INFO  ElementsPageTest - public
+2026-07-25 16:07:21,780 INFO  ElementsPageTest - private
+2026-07-25 16:07:21,792 INFO  ElementsPageTest - classified
+2026-07-25 16:07:21,814 INFO  ElementsPageTest - general
+2026-07-25 16:07:21,830 INFO  ElementsPageTest - wordFile
+2026-07-25 16:07:21,877 INFO  BaseTest - =======================================
+2026-07-25 16:07:21,877 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 16:07:21,877 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-25 16:07:21,877 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [true] but found [false]
+2026-07-25 16:07:21,877 INFO  BaseTest - =======================================
+2026-07-25 16:07:21,877 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:07:21,877 INFO  BaseTest - Closing Browser
+2026-07-25 16:07:22,113 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:07:26,107 INFO  BaseTest - URL Recieved
+2026-07-25 16:07:26,109 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:07:29,837 INFO  ElementsPageTest - notes
+2026-07-25 16:07:29,853 INFO  ElementsPageTest - react
+2026-07-25 16:07:29,872 INFO  ElementsPageTest - angular
+2026-07-25 16:07:29,890 INFO  ElementsPageTest - office
+2026-07-25 16:07:29,906 INFO  ElementsPageTest - public
+2026-07-25 16:07:29,925 INFO  ElementsPageTest - private
+2026-07-25 16:07:29,943 INFO  ElementsPageTest - classified
+2026-07-25 16:07:29,964 INFO  ElementsPageTest - general
+2026-07-25 16:07:29,985 INFO  ElementsPageTest - wordFile
+2026-07-25 16:07:30,007 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:07:30,140 INFO  BaseTest - Closing Browser
+2026-07-25 16:07:30,324 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 16:10:00,043 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 16:10:00,098 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:10:04,809 INFO  BaseTest - URL Recieved
+2026-07-25 16:10:04,824 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:10:08,246 INFO  BaseTest - =======================================
+2026-07-25 16:10:08,246 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 16:10:08,246 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-25 16:10:08,246 INFO  BaseTest - Reason        : java.lang.AssertionError: expected [true] but found [false]
+2026-07-25 16:10:08,246 INFO  BaseTest - =======================================
+2026-07-25 16:10:08,258 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:10:08,266 INFO  BaseTest - Closing Browser
+2026-07-25 16:10:08,485 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:10:12,548 INFO  BaseTest - URL Recieved
+2026-07-25 16:10:12,549 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:10:15,681 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:10:15,792 INFO  BaseTest - Closing Browser
+2026-07-25 16:10:15,982 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-25 16:19:40,338 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-25 16:19:40,369 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:19:45,092 INFO  BaseTest - URL Recieved
+2026-07-25 16:19:45,102 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:19:48,352 INFO  BaseTest - =======================================
+2026-07-25 16:19:48,352 INFO  BaseTest - Retry Attempt : 1
+2026-07-25 16:19:48,352 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-25 16:19:48,352 INFO  BaseTest - Reason        : java.lang.Error: Unresolved compilation problem: 
+	Type mismatch: cannot convert from List<WebElement> to List<String>
+
+2026-07-25 16:19:48,352 INFO  BaseTest - =======================================
+2026-07-25 16:19:48,352 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:19:48,363 INFO  BaseTest - Closing Browser
+2026-07-25 16:19:48,598 INFO  DriverFactory - Browser = chrome
+2026-07-25 16:19:52,828 INFO  BaseTest - URL Recieved
+2026-07-25 16:19:52,829 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-25 16:19:55,879 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-25 16:19:55,992 INFO  BaseTest - Closing Browser
+2026-07-25 16:19:56,199 INFO  TestListener - ========== Test Suite Finished ==========
+2026-07-26 17:49:35,203 INFO  TestListener - ========== Test Suite Started ==========
+2026-07-26 17:49:35,316 INFO  DriverFactory - Browser = chrome
+2026-07-26 17:49:59,264 INFO  BaseTest - URL Recieved
+2026-07-26 17:49:59,292 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-26 17:50:11,539 INFO  BaseTest - =======================================
+2026-07-26 17:50:11,542 INFO  BaseTest - Retry Attempt : 1
+2026-07-26 17:50:11,542 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-07-26 17:50:11,546 INFO  BaseTest - Reason        : java.lang.NullPointerException: Cannot invoke "java.util.List.contains(Object)" because "result" is null
+2026-07-26 17:50:11,546 INFO  BaseTest - =======================================
+2026-07-26 17:50:11,559 WARN  TestListener - FAILED : CheckBxxValidation
+2026-07-26 17:50:11,568 INFO  BaseTest - Closing Browser
+2026-07-26 17:50:13,780 INFO  DriverFactory - Browser = chrome
+2026-07-26 17:50:36,094 INFO  BaseTest - URL Recieved
+2026-07-26 17:50:36,099 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-07-26 17:50:50,245 ERROR TestListener - FAILED : CheckBxxValidation
+2026-07-26 17:50:50,506 INFO  BaseTest - Closing Browser
+2026-07-26 17:50:51,278 INFO  TestListener - ========== Test Suite Finished ==========
+2026-08-01 08:38:28,789 INFO  DriverFactory - Browser = chrome
+2026-08-01 08:40:09,961 INFO  DriverFactory - Browser = chrome
+2026-08-01 08:40:56,010 INFO  DriverFactory - Browser = chrome
+2026-08-01 11:54:13,235 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:02:43,824 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:06:30,630 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:08:59,843 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:16:16,918 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:19:14,150 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:34:05,504 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:38:42,034 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:52:48,618 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:53:09,906 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:54:04,434 INFO  DriverFactory - Browser = chrome
+2026-08-01 12:58:17,714 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:06:12,526 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:09:22,770 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:09:43,462 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:16:43,031 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:20:19,697 INFO  DriverFactory - Browser = chrome
+2026-08-01 13:22:15,943 INFO  DriverFactory - Browser = chrome
+2026-08-01 14:09:57,488 INFO  DriverFactory - Browser = chrome
+2026-08-01 14:12:47,774 INFO  DriverFactory - Browser = chrome
+2026-08-01 14:13:15,562 INFO  DriverFactory - Browser = chrome
+2026-08-01 14:38:28,244 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:38:37,716 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:44:07,456 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:45:29,627 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:46:33,533 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:48:16,817 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:48:53,305 INFO  DriverFactory - Browser = chrome
+2026-08-01 17:52:09,242 INFO  DriverFactory - Browser = chrome
+2026-08-01 18:09:12,552 INFO  DriverFactory - Browser = chrome
+2026-08-01 18:15:39,866 INFO  DriverFactory - Browser = chrome
+2026-08-01 18:16:44,935 INFO  DriverFactory - Browser = chrome
+2026-08-01 18:18:11,224 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:11:08,134 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:17:44,786 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:18:55,774 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:20:34,079 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:31:04,686 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:35:26,750 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:38:11,884 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:41:46,632 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:41:55,337 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:42:02,764 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:44:48,467 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:44:55,398 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:45:01,616 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:46:48,719 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:46:56,467 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:47:09,154 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:50:24,425 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:51:34,056 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:52:18,783 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:55:29,322 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:55:52,324 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:58:41,746 INFO  DriverFactory - Browser = chrome
+2026-08-01 19:59:38,528 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:01:16,524 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:01:23,881 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:01:49,324 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:05:13,095 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:18:36,057 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:20:30,985 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:20:36,219 INFO  ElementsPageTest - You clicked a button
+2026-08-01 20:21:34,912 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:21:40,249 INFO  ElementsPageTest - You clicked a button----------------------------------------
+2026-08-01 20:24:41,281 INFO  DriverFactory - Browser = chrome
+2026-08-01 20:24:46,621 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:02:08,665 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:02:15,128 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:02:15,573 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:03:00,701 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:03:05,913 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:04:43,464 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:04:48,785 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:06:21,056 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:06:26,116 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:06:26,620 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:13:49,892 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:13:55,282 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:13:55,775 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:14:57,231 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:15:02,342 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:15:02,824 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:15:41,541 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:15:46,691 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:15:47,304 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:17:59,493 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:18:05,733 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:18:06,345 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:19:49,843 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:19:55,213 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:19:55,687 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:24:09,857 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:24:15,524 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:24:16,081 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:32:39,380 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:35:51,965 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:37:12,713 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:50:41,953 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:52:40,737 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:53:58,883 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:55:10,833 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:55:47,718 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:56:50,665 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:56:56,469 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:57:01,621 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:57:10,124 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:57:15,867 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:57:16,423 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:57:16,990 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:57:22,624 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:58:24,806 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:58:29,998 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 22:58:30,575 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 22:58:31,107 INFO  DriverFactory - Browser = chrome
+2026-08-01 22:58:38,631 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:11:41,899 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:12:25,710 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:12:27,030 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:12:28,668 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:12:50,918 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:29:44,281 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:30:03,339 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:30:04,624 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:30:06,383 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:30:40,237 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:31:01,451 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:38:23,303 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:38:58,123 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:39:30,034 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:39:31,505 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:39:33,067 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:40:32,708 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:41:03,024 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:45:36,816 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:46:14,799 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:46:15,859 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:47:36,529 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:48:04,313 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:48:05,377 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:48:06,758 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:52:13,927 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:52:47,943 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:52:48,933 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-01 23:58:23,825 INFO  DriverFactory - Browser = chrome
+2026-08-01 23:59:12,107 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-01 23:59:13,135 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 00:01:22,953 INFO  DriverFactory - Browser = chrome
+2026-08-02 00:01:58,279 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 00:01:59,514 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 00:10:27,720 INFO  DriverFactory - Browser = chrome
+2026-08-02 00:11:03,916 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 00:11:05,137 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 00:14:26,741 INFO  DriverFactory - Browser = chrome
+2026-08-02 10:54:08,270 INFO  DriverFactory - Browser = chrome
+2026-08-02 10:54:17,551 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 10:54:18,042 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 19:32:49,971 INFO  DriverFactory - Browser = chrome
+2026-08-02 19:33:02,723 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 19:33:03,732 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 19:40:25,258 INFO  DriverFactory - Browser = chrome
+2026-08-02 19:40:36,198 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 19:40:37,273 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 19:44:02,023 INFO  TestListener - ========== Test Suite Started ==========
+2026-08-02 19:44:02,098 INFO  DriverFactory - Browser = chrome
+2026-08-02 19:44:09,168 INFO  BaseTest - URL Recieved
+2026-08-02 19:44:09,186 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-08-02 19:44:20,457 INFO  BaseTest - =======================================
+2026-08-02 19:44:20,457 INFO  BaseTest - Retry Attempt : 1
+2026-08-02 19:44:20,458 INFO  BaseTest - Test Name     : CheckBxxValidation
+2026-08-02 19:44:20,459 INFO  BaseTest - Reason        : java.lang.NullPointerException: Cannot invoke "java.util.List.contains(Object)" because "result" is null
+2026-08-02 19:44:20,459 INFO  BaseTest - =======================================
+2026-08-02 19:44:20,464 WARN  TestListener - FAILED : CheckBxxValidation
+2026-08-02 19:44:20,466 INFO  BaseTest - Closing Browser
+2026-08-02 19:44:21,095 INFO  DriverFactory - Browser = chrome
+2026-08-02 19:44:25,573 INFO  BaseTest - URL Recieved
+2026-08-02 19:44:25,576 INFO  TestListener -  Testing STARTED : CheckBxxValidation : Check Box Validation
+2026-08-02 19:44:28,019 ERROR TestListener - FAILED : CheckBxxValidation
+2026-08-02 19:44:28,436 INFO  BaseTest - Closing Browser
+2026-08-02 19:44:28,914 INFO  TestListener - ========== Test Suite Finished ==========
+2026-08-02 20:08:27,050 INFO  DriverFactory - Browser = chrome
+2026-08-02 20:08:37,914 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 20:08:38,941 INFO  ElementsPageTest - Confirm Text is You selected Ok
+2026-08-02 20:09:46,208 INFO  DriverFactory - Browser = chrome
+2026-08-02 20:09:56,623 INFO  ElementsPageTest - Alert Name is You clicked a button
+2026-08-02 20:09:57,628 INFO  ElementsPageTest - Confirm Text is You selected Ok
