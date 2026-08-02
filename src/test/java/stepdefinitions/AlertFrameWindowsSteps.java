@@ -87,7 +87,7 @@ public class AlertFrameWindowsSteps {
 	@Then("User clicks the prompt box type {string}")
 	public void user_clicks_the_prompt_box_type(String name) {
 		String Promtname = ap.PromptAlertClick(name);
-		Assert.assertEquals(Promtname, "You entered aaaaaaaaaaaaaaaaaaaa" + name);
+		Assert.assertEquals(Promtname, "You entered " + name);
 	}
 
 ///////         Scenario 5 : 
